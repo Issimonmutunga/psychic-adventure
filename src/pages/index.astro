@@ -520,59 +520,17 @@
     justify-self: end;
   }
 
-  .work-nav {
-    display: flex;
-    gap: 0.4rem;
-  }
-
-  .work-nav button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 38px;
-    height: 38px;
-    padding: 0;
-    border: none;
-    border-radius: 999px;
-    background: var(--soft);
-    color: var(--ink);
-    cursor: pointer;
-    transition: background-color 0.2s var(--ease), opacity 0.2s var(--ease);
-  }
-
-  .work-nav button:hover {
-    background: var(--soft-2);
-  }
-
-  .work-nav svg {
-    width: 16px;
-    height: 16px;
-  }
-
-  /* Padding plus matching negative margin keeps focus rings from being clipped */
   .work-grid {
     --tile-h: 172px;
-    --per-view: 6.4;
     --gap: 0.6rem;
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
     gap: var(--gap);
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-    scrollbar-width: none;
-    padding: 6px;
-    margin: -6px;
-    -webkit-mask-image: linear-gradient(to right, transparent, #000 1.5rem, #000 calc(100% - 1.5rem), transparent);
-    mask-image: linear-gradient(to right, transparent, #000 1.5rem, #000 calc(100% - 1.5rem), transparent);
-  }
-
-  .work-grid::-webkit-scrollbar {
-    display: none;
   }
 
   .work-card {
     position: relative;
-    flex: 0 0 calc((100% - (var(--per-view) - 1) * var(--gap)) / var(--per-view));
-    height: var(--tile-h);
+    min-height: var(--tile-h);
     padding: 1.15rem;
     border-radius: 16px;
     background: var(--soft);
@@ -1092,11 +1050,7 @@
 
   /* ---- Responsive ---- */
 
-  /* Fractional tiles per view leave the next tile peeking in, hinting at the scroll */
   @media (max-width: 1000px) {
-    .work-grid {
-      --per-view: 4.4;
-    }
     .process {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -1130,15 +1084,9 @@
     }
   }
 
-  @media (max-width: 700px) {
-    .work-grid {
-      --per-view: 3.3;
-    }
-  }
-
   @media (max-width: 560px) {
     .work-grid {
-      --per-view: 2.2;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     .work-head-actions {
       justify-self: stretch;
@@ -1450,14 +1398,10 @@
         </div>
         <div class="work-head-actions">
           <p class="section-intro">Selected GIS, geospatial, climate, mapping, and web applications.</p>
-          <div class="work-nav">
-            <button type="button" id="work-prev" aria-label="Scroll projects left" aria-controls="work-grid"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12H3M9 6l-6 6 6 6"/></svg></button>
-            <button type="button" id="work-next" aria-label="Scroll projects right" aria-controls="work-grid"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h18M15 6l6 6-6 6"/></svg></button>
-          </div>
         </div>
       </div>
 
-      <div class="work-grid" id="work-grid" role="region" aria-label="Projects" tabindex="0">
+      <div class="work-grid" id="work-grid" role="region" aria-label="Projects">
 
         <div class="work-card">
           <p class="work-title brand-analytics">business <span class="accent">analytics</span></p>
@@ -1523,6 +1467,23 @@
               <li>Flood extent, depth, and probability mapped anywhere on Earth from a free global DEM</li>
               <li>Terrain-only modelling using HAND and synthetic rating curves</li>
               <li>Exposed assets highlighted for any searched or drawn area, right in the browser</li>
+            </ol>
+          </div>
+        </div>
+
+        <div class="work-card">
+          <p class="work-title"><span style="color:#0071e3">Sway</span></p>
+          <p class="work-tag-front">Structural Monitoring</p>
+          <button type="button" class="work-info-btn" aria-label="Show details for Sway" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
+          <a href="https://sway.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Sway">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+          </a>
+          <div class="work-info" hidden>
+            <span class="work-tag">Structural Monitoring</span>
+            <ol class="card-back-list">
+              <li>Sub-millimetre building deformation tracked from an ordinary phone, webcam, or security camera</li>
+              <li>Sub-pixel edge detection, with camera shake and daily thermal sway separated from real movement</li>
+              <li>Movement, tilt, trend, and alert reports processed privately in the browser, with no sensors</li>
             </ol>
           </div>
         </div>
@@ -1777,6 +1738,7 @@
         <a href="/zoryn">Zoryn</a>
         <a href="/flood-depth">Flood Depth</a>
         <a href="/property-sales">Property Sales</a>
+        <a href="https://sway.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer">Sway</a>
         <a href="/contact">Contact</a>
       </nav>
 
@@ -2016,130 +1978,6 @@
       const url = 'https://wa.me/254706085240?text=' + encodeURIComponent(messageFor(select.value || 'a project'));
       window.open(url, '_blank');
     });
-  })();
-
-  /*
-    Work row: drifts slowly on its own and loops seamlessly.
-    The tiles are cloned once so the row can wrap; clones are hidden from
-    assistive tech and the tab order. Motion pauses on hover, focus, touch,
-    while a details panel is open, off-screen, and for reduced-motion users.
-  */
-  (function () {
-    const grid = document.getElementById('work-grid');
-    const prev = document.getElementById('work-prev');
-    const next = document.getElementById('work-next');
-    const panel = document.getElementById('work-detail');
-    if (!grid || !prev || !next) return;
-
-    const originals = Array.from(grid.querySelectorAll('.work-card'));
-    if (!originals.length) return;
-
-    originals.forEach(function (card) {
-      const clone = card.cloneNode(true);
-      clone.setAttribute('aria-hidden', 'true');
-      clone.querySelectorAll('a, button').forEach(function (el) { el.setAttribute('tabindex', '-1'); });
-      grid.appendChild(clone);
-    });
-
-    const firstClone = originals[originals.length - 1].nextElementSibling;
-    const SPEED = 28; /* px per second */
-    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-    const canHover = window.matchMedia('(hover: hover)');
-
-    let setWidth = 0;
-    let pos = 0;
-    let lastSet = -1;
-    let hovering = false;
-    let focused = false;
-    let onScreen = true;
-    let holdUntil = 0;
-    let lastTime = 0;
-
-    function measure() {
-      setWidth = firstClone.offsetLeft - originals[0].offsetLeft;
-    }
-
-    function wrap(x) {
-      if (setWidth <= 0) return x;
-      while (x >= setWidth) x -= setWidth;
-      while (x < 0) x += setWidth;
-      return x;
-    }
-
-    function jumpTo(x) {
-      pos = x;
-      grid.scrollLeft = x;
-      lastSet = grid.scrollLeft;
-    }
-
-    function hold(ms) {
-      holdUntil = Math.max(holdUntil, performance.now() + ms);
-    }
-
-    function paused(now) {
-      return reduced.matches || hovering || focused || !onScreen || document.hidden ||
-        now < holdUntil || (panel && !panel.hidden);
-    }
-
-    function tick(now) {
-      const dt = lastTime ? Math.min(now - lastTime, 100) : 0;
-      lastTime = now;
-      if (!paused(now) && setWidth > 0) {
-        jumpTo(wrap(pos + SPEED * dt / 1000));
-      }
-      requestAnimationFrame(tick);
-    }
-
-    /* Any scroll we did not cause is the visitor: follow it, then rest a moment */
-    let settleTimer = 0;
-    grid.addEventListener('scroll', function () {
-      if (Math.abs(grid.scrollLeft - lastSet) > 1) {
-        pos = grid.scrollLeft;
-        hold(2500);
-        clearTimeout(settleTimer);
-        settleTimer = setTimeout(function () {
-          if (grid.scrollLeft >= setWidth) jumpTo(wrap(grid.scrollLeft));
-        }, 200);
-      }
-    }, { passive: true });
-
-    function page(dir) {
-      hold(3000);
-      /* Keep room on the left so going back can always wrap */
-      if (dir < 0 && grid.scrollLeft < grid.clientWidth) jumpTo(grid.scrollLeft + setWidth);
-      grid.scrollBy({ left: dir * grid.clientWidth * 0.85, behavior: 'smooth' });
-    }
-
-    prev.addEventListener('click', function () { page(-1); });
-    next.addEventListener('click', function () { page(1); });
-
-    grid.addEventListener('pointerenter', function (e) {
-      if (e.pointerType === 'mouse' && canHover.matches) hovering = true;
-    });
-    grid.addEventListener('pointerleave', function () { hovering = false; });
-    grid.addEventListener('pointerdown', function () { hold(4000); });
-    grid.addEventListener('touchstart', function () { hold(4000); }, { passive: true });
-    grid.addEventListener('wheel', function () { hold(2500); }, { passive: true });
-    /* Only keyboard focus pauses, so a mouse click doesn't leave the row stuck */
-    grid.addEventListener('focusin', function (e) { focused = e.target.matches(':focus-visible'); });
-    grid.addEventListener('focusout', function (e) {
-      if (!grid.contains(e.relatedTarget)) focused = false;
-    });
-
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (entries) {
-        onScreen = entries[0].isIntersecting;
-      }).observe(grid);
-    }
-
-    window.addEventListener('resize', function () {
-      const ratio = setWidth ? pos / setWidth : 0;
-      measure();
-      jumpTo(wrap(ratio * setWidth));
-    });
-
-    measure();
-    requestAnimationFrame(tick);
   })();
 
   /* Work tiles: the info button opens one shared details panel under the row */
