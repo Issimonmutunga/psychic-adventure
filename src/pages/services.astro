@@ -1,0 +1,238 @@
+---
+import Site from '../layouts/Site.astro';
+---
+<Site
+  title="Services"
+  description="GIS, remote sensing, climate risk, geospatial data engineering, AI automation, cartography, web development, and demo videos from Simon Maps in Nairobi, Kenya."
+  path="/services"
+>
+  <section class="wrap svc-page">
+    <header class="page-head svc-head">
+      <h1>Services</h1>
+      <div class="svc-search" id="svc-search">
+        <input type="search" id="svc-input" placeholder="Search" aria-label="Search services" aria-controls="svc-list" autocomplete="off" tabindex="-1" />
+        <button type="button" class="svc-toggle" id="svc-toggle" aria-label="Search services" aria-expanded="false" aria-controls="svc-input">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <ol class="svc-list" id="svc-list">
+      <li class="svc" data-keywords="Location analysis, spatial modelling, site assessment, and geographic decision support.">
+        <a href="/contact?service=GIS%20%26%20Spatial%20Analysis">
+          <span class="svc-num">01</span>
+          <span class="svc-name">GIS &amp; Spatial Analysis</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+        </a>
+      </li>
+      <li class="svc" data-keywords="Spatial databases, data pipelines, processing systems, and large-scale geospatial workflows.">
+        <a href="/contact?service=Geospatial%20Data%20Engineering">
+          <span class="svc-num">02</span>
+          <span class="svc-name">Geospatial Data Engineering</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+        </a>
+      </li>
+      <li class="svc" data-keywords="Satellite imagery, land-cover mapping, environmental monitoring, and change detection.">
+        <a href="/contact?service=Remote%20Sensing%20%26%20Earth%20Observation">
+          <span class="svc-num">03</span>
+          <span class="svc-name">Remote Sensing &amp; Earth Observation</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+        </a>
+      </li>
+      <li class="svc" data-keywords="Climate modelling, hazard assessment, environmental risk, and resilience analysis.">
+        <a href="/contact?service=Climate%20%26%20Environmental%20Risk">
+          <span class="svc-num">04</span>
+          <span class="svc-name">Climate &amp; Environmental Risk</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+        </a>
+      </li>
+      <li class="svc" data-keywords="Intelligent workflows, Python automation, AI-assisted processing, and custom data tools.">
+        <a href="/contact?service=AI%20%26%20Data%20Automation">
+          <span class="svc-num">05</span>
+          <span class="svc-name">AI &amp; Data Automation</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+        </a>
+      </li>
+      <li class="svc" data-keywords="Professional cartography, interactive maps, dashboards, and visual communication.">
+        <a href="/contact?service=Maps%20%26%20Data%20Visualization">
+          <span class="svc-num">06</span>
+          <span class="svc-name">Maps &amp; Data Visualization</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+        </a>
+      </li>
+      <li class="svc" data-keywords="Custom websites and web apps, from consultancy sites to data-driven tools and dashboards.">
+        <a href="/contact?service=Web%20Design%20%26%20Development">
+          <span class="svc-num">07</span>
+          <span class="svc-name">Web Design &amp; Development</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+        </a>
+      </li>
+      <li class="svc" data-keywords="Polished product walkthroughs and explainer videos that show your software, maps, or data tools in action. video screen recording walkthrough explainer product launch tutorial motion">
+        <a href="/contact?service=Professional%20Demo%20Videos">
+          <span class="svc-num">08</span>
+          <span class="svc-name">Professional Demo Videos</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+        </a>
+      </li>
+    </ol>
+    <p class="svc-empty" id="svc-empty" hidden>Nothing matches. <a href="/contact" class="text-link">Ask anyway</a>.</p>
+
+    <p class="svc-foot">Not sure what you need? <a href="/contact" class="text-link">Get in touch</a>.</p>
+  </section>
+</Site>
+
+<style>
+  .svc-page { max-width: 880px; margin-left: max(var(--gutter), (100% - var(--max)) / 2); }
+
+  .svc-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .svc-list { border-top: 1px solid var(--line); }
+
+  .svc a {
+    display: grid;
+    grid-template-columns: 2.6rem minmax(0, 1fr) auto;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 1.05rem 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .svc[hidden] { display: none; }
+
+  .svc-num {
+    font-size: 0.75rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--muted);
+  }
+
+  .svc-name {
+    font-family: var(--font-display);
+    font-size: clamp(1.1rem, 2vw, 1.4rem);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+    transition: transform 0.3s var(--ease);
+  }
+
+  .svc svg {
+    width: 16px;
+    height: 16px;
+    align-self: center;
+    color: var(--muted);
+    opacity: 0;
+    transform: translateX(-6px);
+    transition: opacity 0.2s var(--ease), transform 0.3s var(--ease);
+  }
+
+  .svc a:hover .svc-name { transform: translateX(4px); }
+  .svc a:hover svg,
+  .svc a:focus-visible svg { opacity: 1; transform: none; color: var(--ink); }
+
+  .svc-empty,
+  .svc-foot {
+    margin-top: 1.6rem;
+    font-size: 0.875rem;
+    color: var(--muted);
+  }
+
+  .svc-foot { margin-bottom: clamp(3rem, 8vw, 5rem); }
+
+  /* Search: a small icon that opens a field beside it */
+  .svc-search { display: flex; align-items: center; gap: 0.3rem; margin-bottom: 0.4rem; }
+
+  .svc-search input {
+    width: 0;
+    height: 34px;
+    padding: 0;
+    border: none;
+    border-bottom: 1px solid transparent;
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    font-size: 0.875rem;
+    opacity: 0;
+    transition: width 0.3s var(--ease), opacity 0.2s var(--ease), border-color 0.2s var(--ease);
+  }
+
+  .svc-search input::-webkit-search-cancel-button { -webkit-appearance: none; }
+
+  .svc-search.is-open input {
+    width: min(180px, 45vw);
+    opacity: 1;
+    border-bottom-color: var(--line);
+  }
+
+  .svc-search input:focus-visible { outline: none; border-bottom-color: var(--ink); }
+
+  .svc-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--ink);
+    cursor: pointer;
+    transition: background-color 0.2s var(--ease);
+  }
+
+  .svc-toggle:hover,
+  .svc-search.is-open .svc-toggle { background: var(--soft-2); }
+
+  .svc-toggle svg { width: 17px; height: 17px; }
+</style>
+
+<script>
+  /* Filter the list from the search field, which opens from the icon */
+  const wrap = document.getElementById('svc-search');
+  const input = document.getElementById('svc-input') as HTMLInputElement | null;
+  const toggle = document.getElementById('svc-toggle');
+  const empty = document.getElementById('svc-empty');
+  const items = Array.from(document.querySelectorAll<HTMLElement>('#svc-list .svc'));
+
+  if (wrap && input && toggle) {
+    const haystacks = items.map((li) => (li.textContent + ' ' + (li.dataset.keywords || '')).toLowerCase());
+
+    const filter = () => {
+      const terms = input.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+      let shown = 0;
+      items.forEach((li, i) => {
+        const match = terms.every((t) => haystacks[i].includes(t));
+        li.hidden = !match;
+        if (match) shown++;
+      });
+      if (empty) empty.hidden = shown > 0;
+    };
+
+    const setOpen = (open: boolean) => {
+      wrap.classList.toggle('is-open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      input.tabIndex = open ? 0 : -1;
+      if (open) input.focus();
+    };
+
+    const clear = () => { input.value = ''; filter(); };
+
+    toggle.addEventListener('click', () => {
+      const open = !wrap.classList.contains('is-open');
+      if (!open) clear();
+      setOpen(open);
+    });
+
+    input.addEventListener('input', filter);
+    input.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') { clear(); setOpen(false); toggle.focus(); }
+    });
+    input.addEventListener('blur', () => {
+      setTimeout(() => {
+        if (!input.value && document.activeElement !== toggle) setOpen(false);
+      }, 120);
+    });
+  }
+</script>
