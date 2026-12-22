@@ -73,26 +73,23 @@
 
     --bg: #ffffff;
     --ink: #0a0a0a;
-    --soft: #f5f5f7;
-    --soft-2: #ebebed;
-    --raised: #ffffff;
+    --soft: color-mix(in srgb, var(--ink) 3%, var(--bg));
+    --soft-2: color-mix(in srgb, var(--ink) 6%, var(--bg));
+    --raised: var(--soft);
+    --line: color-mix(in srgb, var(--ink) 8%, var(--bg));
     --muted: color-mix(in srgb, var(--ink) 56%, var(--bg));
   }
 
   html[data-theme="light"] {
     --bg: #ffffff;
     --ink: #0a0a0a;
-    --soft: #f5f5f7;
-    --soft-2: #ebebed;
-    --raised: #ffffff;
   }
 
   html[data-theme="dark"] {
     --bg: #0a0a0a;
     --ink: #f2f2f2;
-    --soft: #131315;
-    --soft-2: #1d1d20;
-    --raised: #1a1a1c;
+    --soft: color-mix(in srgb, var(--ink) 4%, var(--bg));
+    --soft-2: color-mix(in srgb, var(--ink) 8%, var(--bg));
   }
 
   body {
@@ -150,8 +147,9 @@
     padding: clamp(5rem, 11vw, 9rem) 0;
   }
 
+  /* Sections share the page ground so the site reads as one surface */
   .section-tint {
-    background: var(--soft);
+    background: transparent;
   }
 
   /* ---- Nav ---- */
@@ -322,14 +320,14 @@
     padding: 0.8rem 1.5rem;
     border: none;
     border-radius: 999px;
-    background: var(--soft);
+    background: var(--soft-2);
     color: var(--ink);
     cursor: pointer;
     transition: background-color 0.2s var(--ease), color 0.2s var(--ease);
   }
 
   .btn:hover {
-    background: var(--soft-2);
+    background: color-mix(in srgb, var(--ink) 11%, var(--bg));
   }
 
   .btn-solid {
@@ -412,7 +410,7 @@
   }
 
   .service:hover {
-    background: color-mix(in srgb, var(--ink) 3%, var(--raised));
+    background: var(--soft-2);
   }
 
   .service-search {
@@ -817,10 +815,10 @@
     flex-shrink: 0;
   }
 
-  /* ---- Contact: tinted block that follows the theme ---- */
+  /* ---- Contact ---- */
 
   .contact {
-    background: var(--soft);
+    background: transparent;
     color: var(--ink);
     padding: clamp(4rem, 9vw, 7rem) 0;
   }
@@ -1027,8 +1025,70 @@
 
   /* ---- Footer ---- */
 
-  footer .wrap {
-    padding: 2rem 0 2.5rem;
+  .site-footer .wrap {
+    padding: clamp(3rem, 6vw, 4.5rem) 0 2rem;
+    border-top: 1px solid var(--line);
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) repeat(3, minmax(0, 1fr));
+    gap: 2.5rem 2rem;
+  }
+
+  .footer-mark {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    line-height: 1;
+    text-transform: lowercase;
+  }
+
+  .footer-blurb {
+    margin-top: 1rem;
+    max-width: 34ch;
+    font-size: 0.875rem;
+    line-height: 1.65;
+    color: var(--muted);
+  }
+
+  .footer-email {
+    display: inline-block;
+    margin-top: 1rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    transition: opacity 0.2s var(--ease);
+  }
+
+  .footer-email:hover {
+    opacity: 0.7;
+  }
+
+  .footer-col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.6rem;
+  }
+
+  .footer-col h3 {
+    margin-bottom: 0.3rem;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .footer-col a,
+  .footer-legal a {
+    font-size: 0.875rem;
+    color: color-mix(in srgb, var(--ink) 80%, var(--bg));
+    transition: color 0.2s var(--ease);
+  }
+
+  .footer-col a:hover,
+  .footer-legal a:hover {
+    color: var(--ink);
   }
 
   .footer-bottom {
@@ -1036,44 +1096,23 @@
     align-items: center;
     justify-content: space-between;
     flex-wrap: wrap;
-    gap: 1.2rem;
-  }
-
-  .footer-links {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.6rem 1.4rem;
-  }
-
-  .footer-links a {
+    gap: 0.8rem 1.5rem;
+    margin-top: clamp(2.5rem, 5vw, 3.5rem);
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--line);
     font-size: 0.8rem;
     color: var(--muted);
-    transition: color 0.2s var(--ease);
   }
 
-  .footer-links a:hover {
-    color: var(--ink);
-  }
-
-  .loc-tag {
-    font-size: 0.8rem;
+  .footer-legal {
     display: flex;
-    align-items: baseline;
-    gap: 0.6rem;
     flex-wrap: wrap;
+    gap: 0.4rem 1.4rem;
   }
 
-  .loc-tag-text {
+  .footer-legal a {
+    font-size: 0.8rem;
     color: var(--muted);
-    letter-spacing: 0.04em;
-  }
-
-  .footer-mark {
-    font-family: var(--font-display);
-    font-size: 1.35rem;
-    line-height: 1;
-    text-transform: lowercase;
   }
 
   /* ---- Responsive ---- */
@@ -1085,6 +1124,12 @@
   }
 
   @media (max-width: 860px) {
+    .footer-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    .footer-brand {
+      grid-column: 1 / -1;
+    }
     .section-head,
     .hero-foot,
     .footer-top {
@@ -1140,6 +1185,9 @@
     }
     .nav-links a[href="#services"] {
       display: none;
+    }
+    .footer-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     .footer-bottom {
       flex-direction: column;
@@ -1739,21 +1787,45 @@
   </div>
 </section>
 
-<footer>
+<footer class="site-footer">
   <div class="wrap">
-    <div class="footer-bottom">
-      <p class="loc-tag"><span class="footer-mark"><span class="mark-pale">simon</span> <span class="mark-deep">maps</span></span><span class="loc-tag-text">© <span id="year">2026</span> Simon Maps · Nairobi, Kenya</span></p>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <p class="footer-mark"><span class="mark-pale">simon</span> <span class="mark-deep">maps</span></p>
+        <p class="footer-blurb">GIS, remote sensing, climate risk, and geospatial software from Nairobi, Kenya.</p>
+        <a class="footer-email" href="mailto:besimonmutunga@gmail.com">besimonmutunga@gmail.com</a>
+      </div>
 
-      <nav class="footer-links" aria-label="Projects">
+      <nav class="footer-col" aria-label="Explore">
+        <h3>Explore</h3>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#software">Software</a>
+        <a href="https://simonmaps.shinyapps.io/simonmaps/" target="_blank" rel="noopener noreferrer">Maps</a>
+        <a href="/contact">Contact</a>
+      </nav>
+
+      <nav class="footer-col" aria-label="Projects">
+        <h3>Projects</h3>
         <a href="/latent-earth">Latent Earth</a>
         <a href="/zoryn">Zoryn</a>
         <a href="/flood-depth">Flood Depth</a>
         <a href="/property-sales">Property Sales</a>
         <a href="https://sway.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer">Sway</a>
-        <a href="/contact">Contact</a>
       </nav>
 
-      <nav class="footer-links" aria-label="Legal">
+      <nav class="footer-col" aria-label="Connect">
+        <h3>Connect</h3>
+        <a href="https://www.linkedin.com/in/invincible-simon" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/Issimonmutunga" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://wa.me/254706085240" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="tel:+254706085240">Call</a>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> Simon Maps · Nairobi, Kenya</p>
+      <nav class="footer-legal" aria-label="Legal">
         <a href="/privacy">Privacy Policy</a>
         <a href="/terms">Terms of Service</a>
       </nav>
