@@ -41,7 +41,9 @@ const fonts = brandFonts
 <meta name="author" content="Simon Mutunga" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href={url} />
-<link rel="icon" href="/favicon.ico" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" href="/icon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="/app-icon.png" />
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
 <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)" />
 
@@ -234,12 +236,14 @@ const fonts = brandFonts
     height: var(--nav-h);
   }
 
+  /* Contour hill symbol: ink rings, orange summit point */
   .topbar-mark {
-    font-family: var(--font-display);
-    font-size: 1.1rem;
-    line-height: 1;
-    letter-spacing: -0.01em;
-    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    margin-left: -7px;
   }
 
   .topbar-links {
@@ -375,7 +379,7 @@ const fonts = brandFonts
 <body>
 <header class="topbar">
   <div class="wrap">
-    <a href="/" class="topbar-mark" aria-label="Simon Maps home"><span class="mark-pale">simon</span> <span class="mark-deep">maps</span></a>
+    <a href="/" class="topbar-mark" aria-label="Simon Maps home"><svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true"><g transform="rotate(-12 32 34)" fill="none" stroke="currentColor" stroke-width="4"><ellipse cx="32" cy="38" rx="26" ry="17"/><ellipse cx="34" cy="33" rx="13" ry="8"/></g><circle cx="33.8" cy="32.6" r="4" fill="#EA580C"/></svg></a>
     <nav class="topbar-links" aria-label="Site">
       {nav.map((item) => (
         <a
