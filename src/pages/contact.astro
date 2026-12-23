@@ -21,15 +21,13 @@ const sheetsUrl = import.meta.env.PUBLIC_SHEETS_URL ?? '';
           <label for="cf-name">Name</label>
           <input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="120" />
         </div>
-        <div class="field-row">
-          <div class="field">
-            <label for="cf-email">Email</label>
-            <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="160" />
-          </div>
-          <div class="field">
-            <label for="cf-phone">Phone <span>(optional)</span></label>
-            <input id="cf-phone" name="phone" type="tel" autocomplete="tel" maxlength="40" />
-          </div>
+        <div class="field">
+          <label for="cf-email">Email</label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="160" />
+        </div>
+        <div class="field">
+          <label for="cf-phone">Phone <span>(optional)</span></label>
+          <input id="cf-phone" name="phone" type="tel" autocomplete="tel" maxlength="40" />
         </div>
         <div class="field">
           <label for="service-select">What do you need help with?</label>
@@ -93,7 +91,6 @@ const sheetsUrl = import.meta.env.PUBLIC_SHEETS_URL ?? '';
   }
 
   .field { display: flex; flex-direction: column; gap: 0.2rem; min-width: 0; }
-  .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
 
   .field label {
     font-size: 0.72rem;
@@ -198,9 +195,7 @@ const sheetsUrl = import.meta.env.PUBLIC_SHEETS_URL ?? '';
     .contact-grid { grid-template-columns: minmax(0, 1fr); }
   }
 
-  @media (max-width: 420px) {
-    .field-row { grid-template-columns: minmax(0, 1fr); }
-  }
+
 </style>
 
 <script>
