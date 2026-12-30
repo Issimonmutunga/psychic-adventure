@@ -15,6 +15,28 @@ import Site from '../layouts/Site.astro';
 
     <div class="work-grid" id="work-grid" role="region" aria-label="Projects">
 
+        <div class="work-card" style="--b:#10383a;--bi:#e8ece2;--ba:#e3c766">
+          <div class="work-card-inner">
+            <div class="work-face work-front">
+            <p class="work-title brand-mapor">Mapor</p>
+            <button type="button" class="work-info-btn" aria-label="Show details for Mapor" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
+            <a href="https://mapor.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Mapor">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+            </a>
+            </div>
+            <div class="work-face work-back" aria-hidden="true" inert>
+                <span class="work-tag">Interactive Mapping</span>
+                <ol class="card-back-list">
+                  <li>An interactive map of Kenya where you colour your own area and decide what it means</li>
+                  <li>County boundaries drawn over shaded terrain, from the coast up to 5,200&nbsp;m</li>
+                  <li>Sign in with Google and start mapping straight from the browser</li>
+                </ol>
+              <button type="button" class="work-back-btn" aria-label="Hide details for Mapor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+              <a href="https://mapor.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="back-visit-btn" aria-label="Visit Mapor"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg></a>
+            </div>
+          </div>
+        </div>
+
         <div class="work-card" style="--b:#0f766e;--bi:#ffffff;--ba:#b9f0e8">
           <div class="work-card-inner">
             <div class="work-face work-front">
@@ -512,6 +534,19 @@ import Site from '../layouts/Site.astro';
 
   html[data-theme="dark"] .brand-latent .accent {
     color: #7fd6e0;
+  }
+
+  .brand-mapor {
+    font-family: 'IM Fell English', 'Iowan Old Style', Georgia, serif;
+    font-weight: 400;
+    font-size: 1.05rem;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    color: #10383a;
+  }
+
+  html[data-theme="dark"] .brand-mapor {
+    color: #e8ece2;
   }
 
   .brand-deskbender {
