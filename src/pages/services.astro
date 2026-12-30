@@ -1,5 +1,33 @@
 ---
 import Site from '../layouts/Site.astro';
+
+// Each service gets a small line icon; the "a" (accent) parts take the card's own colour
+const services = [
+  { name: 'GIS & Spatial Analysis', hue: '#0d9488',
+    keywords: 'Location analysis, spatial modelling, site assessment, and geographic decision support.',
+    icon: [['a', 'M12 3l9 4.5-9 4.5-9-4.5z'], ['', 'M3 12l9 4.5 9-4.5'], ['', 'M3 16.5l9 4.5 9-4.5']] },
+  { name: 'Geospatial Data Engineering', hue: '#4f46e5',
+    keywords: 'Spatial databases, data pipelines, processing systems, and large-scale geospatial workflows.',
+    icon: [['', 'M5 5.5c0-1.4 3.1-2.5 7-2.5s7 1.1 7 2.5-3.1 2.5-7 2.5-7-1.1-7-2.5z'], ['', 'M5 5.5v6c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-6'], ['', 'M5 11.5v6c0 1.4 3.1 2.5 7 2.5'], ['a', 'M14 19h3.5'], ['a', 'M19.5 17a2 2 0 1 1 0 4 2 2 0 0 1 0-4z']] },
+  { name: 'Remote Sensing & Earth Observation', hue: '#0284c7',
+    keywords: 'Satellite imagery, land-cover mapping, environmental monitoring, and change detection.',
+    icon: [['', 'M10.5 8.5h3a.5.5 0 0 1 .5.5v5a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5V9a.5.5 0 0 1 .5-.5z'], ['', 'M3 9.5h6v4H3zM15 9.5h6v4h-6z'], ['', 'M6 9.5v4M18 9.5v4'], ['a', 'M9.6 17.5a3.4 3.4 0 0 0 4.8 0'], ['a', 'M7.5 19.6a6.4 6.4 0 0 0 9 0']] },
+  { name: 'Climate & Environmental Risk', hue: '#d97706',
+    keywords: 'Climate modelling, hazard assessment, environmental risk, and resilience analysis.',
+    icon: [['a', 'M12 6.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7z'], ['a', 'M12 2.5v1.2M5.6 4.6l.9.9M18.4 4.6l-.9.9'], ['', 'M3 16.5c1.5-1.2 3-1.2 4.5 0s3 1.2 4.5 0 3-1.2 4.5 0 3 1.2 4.5 0'], ['', 'M3 20.5c1.5-1.2 3-1.2 4.5 0s3 1.2 4.5 0 3-1.2 4.5 0 3 1.2 4.5 0']] },
+  { name: 'AI & Data Automation', hue: '#7c3aed',
+    keywords: 'Intelligent workflows, Python automation, AI-assisted processing, and custom data tools.',
+    icon: [['a', 'M11 3c.6 3.6 2.4 5.4 6 6-3.6.6-5.4 2.4-6 6-.6-3.6-2.4-5.4-6-6 3.6-.6 5.4-2.4 6-6z'], ['', 'M18.5 14.5c.3 1.5.9 2.1 2.4 2.4-1.5.3-2.1.9-2.4 2.4-.3-1.5-.9-2.1-2.4-2.4 1.5-.3 2.1-.9 2.4-2.4z'], ['', 'M5.5 16.5c.2 1 .6 1.4 1.6 1.6-1 .2-1.4.6-1.6 1.6-.2-1-.6-1.4-1.6-1.6 1-.2 1.4-.6 1.6-1.6z']] },
+  { name: 'Maps & Data Visualization', hue: '#e11d48',
+    keywords: 'Professional cartography, interactive maps, dashboards, and visual communication.',
+    icon: [['', 'M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z'], ['', 'M9 4v14M15 6v14'], ['a dash', 'M5 15.5c2-3.5 3.5-1 5.5-3.5s3.5-1.5 5-4 2-2 3-2.5']] },
+  { name: 'Web Design & Development', hue: '#059669',
+    keywords: 'Custom websites and web apps, from consultancy sites to data-driven tools and dashboards.',
+    icon: [['', 'M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z'], ['', 'M3 8.5h18'], ['', 'M6 6.3h.01M8.3 6.3h.01'], ['a', 'M10 12.5l-2 2 2 2M14 12.5l2 2-2 2']] },
+  { name: 'Professional Demo Videos', hue: '#ea580c',
+    keywords: 'Polished product walkthroughs and explainer videos that show your software, maps, or data tools in action. video screen recording walkthrough explainer product launch tutorial motion',
+    icon: [['', 'M6 5h8a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3z'], ['', 'M17 10l4-2.5v9L17 14'], ['a fill', 'M8.5 9.3v5.4l4.3-2.7z']] },
+];
 ---
 <Site
   title="Services"
@@ -17,63 +45,25 @@ import Site from '../layouts/Site.astro';
       </div>
     </header>
 
-    <ol class="svc-list" id="svc-list">
-      <li class="svc" data-keywords="Location analysis, spatial modelling, site assessment, and geographic decision support.">
-        <a href="/contact?service=GIS%20%26%20Spatial%20Analysis">
-          <span class="svc-num">01</span>
-          <span class="svc-name">GIS &amp; Spatial Analysis</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-        </a>
-      </li>
-      <li class="svc" data-keywords="Spatial databases, data pipelines, processing systems, and large-scale geospatial workflows.">
-        <a href="/contact?service=Geospatial%20Data%20Engineering">
-          <span class="svc-num">02</span>
-          <span class="svc-name">Geospatial Data Engineering</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-        </a>
-      </li>
-      <li class="svc" data-keywords="Satellite imagery, land-cover mapping, environmental monitoring, and change detection.">
-        <a href="/contact?service=Remote%20Sensing%20%26%20Earth%20Observation">
-          <span class="svc-num">03</span>
-          <span class="svc-name">Remote Sensing &amp; Earth Observation</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-        </a>
-      </li>
-      <li class="svc" data-keywords="Climate modelling, hazard assessment, environmental risk, and resilience analysis.">
-        <a href="/contact?service=Climate%20%26%20Environmental%20Risk">
-          <span class="svc-num">04</span>
-          <span class="svc-name">Climate &amp; Environmental Risk</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-        </a>
-      </li>
-      <li class="svc" data-keywords="Intelligent workflows, Python automation, AI-assisted processing, and custom data tools.">
-        <a href="/contact?service=AI%20%26%20Data%20Automation">
-          <span class="svc-num">05</span>
-          <span class="svc-name">AI &amp; Data Automation</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-        </a>
-      </li>
-      <li class="svc" data-keywords="Professional cartography, interactive maps, dashboards, and visual communication.">
-        <a href="/contact?service=Maps%20%26%20Data%20Visualization">
-          <span class="svc-num">06</span>
-          <span class="svc-name">Maps &amp; Data Visualization</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-        </a>
-      </li>
-      <li class="svc" data-keywords="Custom websites and web apps, from consultancy sites to data-driven tools and dashboards.">
-        <a href="/contact?service=Web%20Design%20%26%20Development">
-          <span class="svc-num">07</span>
-          <span class="svc-name">Web Design &amp; Development</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-        </a>
-      </li>
-      <li class="svc" data-keywords="Polished product walkthroughs and explainer videos that show your software, maps, or data tools in action. video screen recording walkthrough explainer product launch tutorial motion">
-        <a href="/contact?service=Professional%20Demo%20Videos">
-          <span class="svc-num">08</span>
-          <span class="svc-name">Professional Demo Videos</span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-        </a>
-      </li>
+    <ol class="svc-grid" id="svc-list">
+      {services.map((svc, i) => (
+        <li class="svc" data-keywords={svc.keywords} style={`--hue:${svc.hue}`}>
+          <a href={`/contact?service=${encodeURIComponent(svc.name)}`}>
+            <span class="svc-top">
+              <span class="svc-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  {svc.icon.map(([cls, d]) => <path d={d} class={cls || undefined} />)}
+                </svg>
+              </span>
+              <span class="svc-num">{String(i + 1).padStart(2, '0')}</span>
+            </span>
+            <span class="svc-bottom">
+              <span class="svc-name">{svc.name}</span>
+              <svg class="svc-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+            </span>
+          </a>
+        </li>
+      ))}
     </ol>
     <p class="svc-empty" id="svc-empty" hidden>Nothing matches. <a href="/contact" class="text-link">Ask anyway</a>.</p>
 
@@ -82,7 +72,7 @@ import Site from '../layouts/Site.astro';
 </Site>
 
 <style>
-  .svc-page { max-width: 880px; margin-left: max(var(--gutter), (100% - var(--max)) / 2); }
+  .svc-page { max-width: 1000px; margin-left: max(var(--gutter), (100% - var(--max)) / 2); }
 
   .svc-head {
     display: flex;
@@ -91,46 +81,115 @@ import Site from '../layouts/Site.astro';
     gap: 1rem;
   }
 
-  .svc-list { border-top: 1px solid var(--line); }
-
-  .svc a {
+  .svc-grid {
     display: grid;
-    grid-template-columns: 2.6rem minmax(0, 1fr) auto;
-    align-items: baseline;
-    gap: 1rem;
-    padding: 1.05rem 0;
-    border-bottom: 1px solid var(--line);
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+    gap: 0.75rem;
   }
 
   .svc[hidden] { display: none; }
 
+  .svc a {
+    --tint: color-mix(in srgb, var(--hue) 12%, transparent);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 2.2rem;
+    height: 100%;
+    min-height: 188px;
+    padding: 1.15rem 1.15rem 1.2rem;
+    border-radius: 16px;
+    background: var(--soft);
+    transition: background-color 0.25s var(--ease), transform 0.3s var(--ease);
+  }
+
+  .svc a:hover,
+  .svc a:focus-visible { background: var(--soft-2); transform: translateY(-2px); }
+  .svc a:focus-visible { outline: 2px solid var(--hue); outline-offset: 2px; }
+
+  .svc-top,
+  .svc-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.8rem;
+  }
+
+  .svc-top { align-items: flex-start; }
+  .svc-bottom { align-items: flex-end; }
+
+  .svc-icon {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: var(--tint);
+    color: var(--ink);
+    transition: border-radius 0.35s var(--ease), background-color 0.25s var(--ease);
+  }
+
+  .svc-icon svg { width: 26px; height: 26px; overflow: visible; }
+
+  /* The accent strokes take the card colour and drift a little on hover */
+  .svc-icon .a {
+    stroke: var(--hue);
+    transition: transform 0.4s var(--ease);
+  }
+
+  .svc-icon .fill { fill: var(--hue); }
+  .svc-icon .dash { stroke-dasharray: 2 2.4; }
+
+  .svc a:hover .svc-icon { border-radius: 50%; }
+  .svc a:hover .svc-icon .a { transform: translate(0.6px, -1.2px); }
+  .svc a:hover .svc-icon .dash { animation: svc-route 1.2s linear infinite; }
+
+  @keyframes svc-route { to { stroke-dashoffset: -8.8; } }
+
+  html[data-theme="dark"] .svc { --hue-dk: color-mix(in srgb, var(--hue) 70%, white); }
+  html[data-theme="dark"] .svc-icon .a { stroke: var(--hue-dk); }
+  html[data-theme="dark"] .svc-icon .fill { fill: var(--hue-dk); }
+  html[data-theme="dark"] .svc a { --tint: color-mix(in srgb, var(--hue) 22%, transparent); }
+
   .svc-num {
-    font-size: 0.75rem;
+    font-size: 0.7rem;
     font-variant-numeric: tabular-nums;
     color: var(--muted);
   }
 
   .svc-name {
+    max-width: 15ch;
     font-family: var(--font-display);
-    font-size: clamp(1.1rem, 2vw, 1.4rem);
+    font-size: 1.05rem;
     font-weight: 500;
-    letter-spacing: -0.02em;
-    transition: transform 0.3s var(--ease);
+    line-height: 1.25;
+    letter-spacing: -0.015em;
   }
 
-  .svc svg {
-    width: 16px;
-    height: 16px;
-    align-self: center;
+  .svc-go {
+    flex: none;
+    width: 18px;
+    height: 18px;
     color: var(--muted);
     opacity: 0;
-    transform: translateX(-6px);
-    transition: opacity 0.2s var(--ease), transform 0.3s var(--ease);
+    transform: translate(-4px, 4px);
+    transition: opacity 0.2s var(--ease), transform 0.3s var(--ease), color 0.2s var(--ease);
   }
 
-  .svc a:hover .svc-name { transform: translateX(4px); }
-  .svc a:hover svg,
-  .svc a:focus-visible svg { opacity: 1; transform: none; color: var(--ink); }
+  .svc a:hover .svc-go,
+  .svc a:focus-visible .svc-go { opacity: 1; transform: none; color: var(--ink); }
+
+  @media (hover: none) {
+    .svc-go { opacity: 0.5; transform: none; }
+  }
+
+  @media (max-width: 480px) {
+    .svc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; }
+    .svc a { min-height: 164px; padding: 1rem; gap: 1.6rem; }
+    .svc-name { max-width: none; font-size: 0.95rem; }
+    .svc-go { display: none; }
+    .svc-icon { width: 42px; height: 42px; border-radius: 12px; }
+    .svc-icon svg { width: 23px; height: 23px; }
+  }
 
   .svc-empty,
   .svc-foot {
@@ -189,7 +248,7 @@ import Site from '../layouts/Site.astro';
 </style>
 
 <script>
-  /* Filter the list from the search field, which opens from the icon */
+  /* Filter the cards from the search field, which opens from the icon */
   const wrap = document.getElementById('svc-search');
   const input = document.getElementById('svc-input') as HTMLInputElement | null;
   const toggle = document.getElementById('svc-toggle');
