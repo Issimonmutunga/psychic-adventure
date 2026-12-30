@@ -37,6 +37,28 @@ import Site from '../layouts/Site.astro';
           </div>
         </div>
 
+        <div class="work-card" style="--b:#0e1428;--bi:#eef1f8;--ba:#ff8a57">
+          <div class="work-card-inner">
+            <div class="work-face work-front">
+            <p class="work-title brand-shiny">Simon<span class="accent">Maps</span></p>
+            <button type="button" class="work-info-btn" aria-label="Show details for SimonMaps Shiny" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
+            <a href="https://simonmaps.shinyapps.io/simonmaps/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit SimonMaps Shiny">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+            </a>
+            </div>
+            <div class="work-face work-back" aria-hidden="true" inert>
+                <span class="work-tag">Emissions Mapping · R Shiny</span>
+                <ol class="card-back-list">
+                  <li>An R Shiny explorer for gridded CO₂ emissions from the EU JRC EDGAR inventory</li>
+                  <li>County and sub-county totals, rankings, and national figures from the World Bank Indicators API</li>
+                  <li>A 3D view built with rayshader that raises emissions as height or drapes them over terrain</li>
+                </ol>
+              <button type="button" class="work-back-btn" aria-label="Hide details for SimonMaps Shiny"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+              <a href="https://simonmaps.shinyapps.io/simonmaps/" target="_blank" rel="noopener noreferrer" class="back-visit-btn" aria-label="Visit SimonMaps Shiny"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg></a>
+            </div>
+          </div>
+        </div>
+
         <div class="work-card" style="--b:#0f766e;--bi:#ffffff;--ba:#b9f0e8">
           <div class="work-card-inner">
             <div class="work-face work-front">
@@ -547,6 +569,25 @@ import Site from '../layouts/Site.astro';
 
   html[data-theme="dark"] .brand-mapor {
     color: #e8ece2;
+  }
+
+  .brand-shiny {
+    font-family: 'Inter', var(--font-body);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: #0e1428;
+  }
+
+  .brand-shiny .accent {
+    color: #e8622c;
+  }
+
+  html[data-theme="dark"] .brand-shiny {
+    color: #eef1f8;
+  }
+
+  html[data-theme="dark"] .brand-shiny .accent {
+    color: #ff8a57;
   }
 
   .brand-deskbender {
