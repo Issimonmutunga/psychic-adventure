@@ -15,279 +15,379 @@ import Site from '../layouts/Site.astro';
 
     <div class="work-grid" id="work-grid" role="region" aria-label="Projects">
 
-        <div class="work-card">
-          <p class="work-title brand-analytics">business <span class="accent">analytics</span></p>
-          <button type="button" class="work-info-btn" aria-label="Show details for business analytics" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
-          <a href="https://issimonmutunga.github.io/analytics/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit business analytics">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-          </a>
-          <div class="work-info" hidden>
-            <span class="work-tag">Location Intelligence</span>
-            <ol class="card-back-list">
-              <li>Where Kenyan businesses are opening and closing, read from yearly OpenStreetMap snapshots since 2019</li>
-              <li>Neighbourhood momentum measured against the city-wide trend, so newly mapped shops aren't mistaken for growth</li>
-              <li>A weighted site finder blending footfall anchors, matatu stops, competition, and recent momentum</li>
-            </ol>
+        <div class="work-card" style="--b:#0f766e;--bi:#ffffff;--ba:#b9f0e8">
+          <div class="work-card-inner">
+            <div class="work-face work-front">
+            <p class="work-title brand-analytics">business <span class="accent">analytics</span></p>
+            <button type="button" class="work-info-btn" aria-label="Show details for business analytics" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
+            <a href="https://issimonmutunga.github.io/analytics/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit business analytics">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+            </a>
+            </div>
+            <div class="work-face work-back" aria-hidden="true" inert>
+                <span class="work-tag">Location Intelligence</span>
+                <ol class="card-back-list">
+                  <li>Where Kenyan businesses are opening and closing, read from yearly OpenStreetMap snapshots since 2019</li>
+                  <li>Neighbourhood momentum measured against the city-wide trend, so newly mapped shops aren't mistaken for growth</li>
+                  <li>A weighted site finder blending footfall anchors, matatu stops, competition, and recent momentum</li>
+                </ol>
+              <button type="button" class="work-back-btn" aria-label="Hide details for business analytics"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+              <a href="https://issimonmutunga.github.io/analytics/" target="_blank" rel="noopener noreferrer" class="back-visit-btn" aria-label="Visit business analytics"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg></a>
+            </div>
           </div>
         </div>
 
-        <div class="work-card">
-          <p class="work-title brand-sarateal">Sarateal</p>
-          <button type="button" class="work-info-btn" aria-label="Show details for Sarateal" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
-          <a href="https://sarateal.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Sarateal">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-          </a>
-          <div class="work-info" hidden>
-            <span class="work-tag">Agricultural Data Platform</span>
-            <ol class="card-back-list">
-              <li>Market prices, weather, and geospatial data combined into one dashboard</li>
-              <li>Trend tracking to help time sales and planting decisions</li>
-              <li>Tools aimed at closing the information gap in agricultural supply chains</li>
-            </ol>
+        <div class="work-card" style="--b:#1e4a3d;--bi:#f1f7f3;--ba:#9fd8c3">
+          <div class="work-card-inner">
+            <div class="work-face work-front">
+            <p class="work-title brand-sarateal">Sarateal</p>
+            <button type="button" class="work-info-btn" aria-label="Show details for Sarateal" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
+            <a href="https://sarateal.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Sarateal">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+            </a>
+            </div>
+            <div class="work-face work-back" aria-hidden="true" inert>
+                <span class="work-tag">Agricultural Data Platform</span>
+                <ol class="card-back-list">
+                  <li>Market prices, weather, and geospatial data combined into one dashboard</li>
+                  <li>Trend tracking to help time sales and planting decisions</li>
+                  <li>Tools aimed at closing the information gap in agricultural supply chains</li>
+                </ol>
+              <button type="button" class="work-back-btn" aria-label="Hide details for Sarateal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+              <a href="https://sarateal.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="back-visit-btn" aria-label="Visit Sarateal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg></a>
+            </div>
           </div>
         </div>
 
-        <div class="work-card">
-          <p class="work-title"><span style="color:#0891b2">Zoryn</span></p>
-          <button type="button" class="work-info-btn" aria-label="Show details for Zoryn" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
-          <a href="https://zoryn.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Zoryn">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-          </a>
-          <div class="work-info" hidden>
-            <span class="work-tag">Climate Intelligence Tool</span>
-            <ol class="card-back-list">
-              <li>Interactive maps and timelines for exploring climate and environmental risk</li>
-              <li>Geospatial layers that reveal how hazard exposure shifts over time</li>
-              <li>A browsing experience built for understanding risk at any location</li>
-            </ol>
+        <div class="work-card" style="--b:#0e7490;--bi:#ffffff;--ba:#bdeefb">
+          <div class="work-card-inner">
+            <div class="work-face work-front">
+            <p class="work-title"><span style="color:#0891b2">Zoryn</span></p>
+            <button type="button" class="work-info-btn" aria-label="Show details for Zoryn" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
+            <a href="https://zoryn.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Zoryn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+            </a>
+            </div>
+            <div class="work-face work-back" aria-hidden="true" inert>
+                <span class="work-tag">Climate Intelligence Tool</span>
+                <ol class="card-back-list">
+                  <li>Interactive maps and timelines for exploring climate and environmental risk</li>
+                  <li>Geospatial layers that reveal how hazard exposure shifts over time</li>
+                  <li>A browsing experience built for understanding risk at any location</li>
+                </ol>
+              <button type="button" class="work-back-btn" aria-label="Hide details for Zoryn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+              <a href="https://zoryn.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="back-visit-btn" aria-label="Visit Zoryn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg></a>
+            </div>
           </div>
         </div>
 
-        <div class="work-card">
-          <p class="work-title"><span style="color:#2563eb">Flood</span> Depth</p>
-          <button type="button" class="work-info-btn" aria-label="Show details for Flood Depth" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
-          <a href="https://flood.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Flood Depth">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-          </a>
-          <div class="work-info" hidden>
-            <span class="work-tag">Flood Mapping Tool</span>
-            <ol class="card-back-list">
-              <li>Flood extent, depth, and probability mapped anywhere on Earth from a free global DEM</li>
-              <li>Terrain-only modelling using HAND and synthetic rating curves</li>
-              <li>Exposed assets highlighted for any searched or drawn area, right in the browser</li>
-            </ol>
+        <div class="work-card" style="--b:#2563eb;--bi:#ffffff;--ba:#cfe0ff">
+          <div class="work-card-inner">
+            <div class="work-face work-front">
+            <p class="work-title"><span style="color:#2563eb">Flood</span> Depth</p>
+            <button type="button" class="work-info-btn" aria-label="Show details for Flood Depth" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
+            <a href="https://flood.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Flood Depth">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+            </a>
+            </div>
+            <div class="work-face work-back" aria-hidden="true" inert>
+                <span class="work-tag">Flood Mapping Tool</span>
+                <ol class="card-back-list">
+                  <li>Flood extent, depth, and probability mapped anywhere on Earth from a free global DEM</li>
+                  <li>Terrain-only modelling using HAND and synthetic rating curves</li>
+                  <li>Exposed assets highlighted for any searched or drawn area, right in the browser</li>
+                </ol>
+              <button type="button" class="work-back-btn" aria-label="Hide details for Flood Depth"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+              <a href="https://flood.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="back-visit-btn" aria-label="Visit Flood Depth"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg></a>
+            </div>
           </div>
         </div>
 
-        <div class="work-card">
-          <p class="work-title"><span style="color:#0071e3">Sway</span></p>
-          <button type="button" class="work-info-btn" aria-label="Show details for Sway" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
-          <a href="https://sway.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Sway">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-          </a>
-          <div class="work-info" hidden>
-            <span class="work-tag">Structural Monitoring</span>
-            <ol class="card-back-list">
-              <li>Sub-millimetre building deformation tracked from an ordinary phone, webcam, or security camera</li>
-              <li>Sub-pixel edge detection, with camera shake and daily thermal sway separated from real movement</li>
-              <li>Movement, tilt, trend, and alert reports processed privately in the browser, with no sensors</li>
-            </ol>
+        <div class="work-card" style="--b:#0063c7;--bi:#ffffff;--ba:#cfe4ff">
+          <div class="work-card-inner">
+            <div class="work-face work-front">
+            <p class="work-title"><span style="color:#0071e3">Sway</span></p>
+            <button type="button" class="work-info-btn" aria-label="Show details for Sway" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
+            <a href="https://sway.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Sway">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+            </a>
+            </div>
+            <div class="work-face work-back" aria-hidden="true" inert>
+                <span class="work-tag">Structural Monitoring</span>
+                <ol class="card-back-list">
+                  <li>Sub-millimetre building deformation tracked from an ordinary phone, webcam, or security camera</li>
+                  <li>Sub-pixel edge detection, with camera shake and daily thermal sway separated from real movement</li>
+                  <li>Movement, tilt, trend, and alert reports processed privately in the browser, with no sensors</li>
+                </ol>
+              <button type="button" class="work-back-btn" aria-label="Hide details for Sway"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+              <a href="https://sway.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="back-visit-btn" aria-label="Visit Sway"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg></a>
+            </div>
           </div>
         </div>
 
-        <div class="work-card">
-          <p class="work-title brand-deskbender">deskbender</p>
-          <button type="button" class="work-info-btn" aria-label="Show details for Deskbender" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
-          <a href="https://deskbender.com/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Deskbender">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-          </a>
-          <div class="work-info" hidden>
-            <span class="work-tag">SaaS Product</span>
-            <ol class="card-back-list">
-              <li>Admin software for NGOs, cooperatives, and small organisations, priced per document or by the month</li>
-              <li>Twelve desks covering expenses, procurement, events, volunteers, governance, and donor reporting</li>
-              <li>Sustainability-certificate self-checks that help suppliers answer buyers on ISO, B Corp, Fairtrade, and more</li>
-            </ol>
+        <div class="work-card" style="--b:#00545f;--bi:#ffffff;--ba:#a6e3ea">
+          <div class="work-card-inner">
+            <div class="work-face work-front">
+            <p class="work-title brand-deskbender">deskbender</p>
+            <button type="button" class="work-info-btn" aria-label="Show details for Deskbender" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
+            <a href="https://deskbender.com/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Deskbender">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+            </a>
+            </div>
+            <div class="work-face work-back" aria-hidden="true" inert>
+                <span class="work-tag">SaaS Product</span>
+                <ol class="card-back-list">
+                  <li>Admin software for NGOs, cooperatives, and small organisations, priced per document or by the month</li>
+                  <li>Twelve desks covering expenses, procurement, events, volunteers, governance, and donor reporting</li>
+                  <li>Sustainability-certificate self-checks that help suppliers answer buyers on ISO, B Corp, Fairtrade, and more</li>
+                </ol>
+              <button type="button" class="work-back-btn" aria-label="Hide details for Deskbender"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+              <a href="https://deskbender.com/" target="_blank" rel="noopener noreferrer" class="back-visit-btn" aria-label="Visit Deskbender"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg></a>
+            </div>
           </div>
         </div>
 
-        <div class="work-card">
-          <p class="work-title brand-ndeto">ndeto <span class="accent">batteries</span></p>
-          <button type="button" class="work-info-btn" aria-label="Show details for Ndeto Batteries" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
-          <a href="https://ndetobatteries.com/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Ndeto Batteries">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-          </a>
-          <div class="work-info" hidden>
-            <span class="work-tag">Web Development</span>
-            <ol class="card-back-list">
-              <li>Website for a Nairobi battery specialist with thirty-five years at the bench</li>
-              <li>Batteries, repairs, swaps, and testing laid out for cars, trucks, boda bodas, and fleets</li>
-              <li>One-tap call and WhatsApp so visitors turn straight into customers</li>
-            </ol>
+        <div class="work-card" style="--b:#1c2721;--bi:#eef2ef;--ba:#f5dc3c">
+          <div class="work-card-inner">
+            <div class="work-face work-front">
+            <p class="work-title brand-ndeto">ndeto <span class="accent">batteries</span></p>
+            <button type="button" class="work-info-btn" aria-label="Show details for Ndeto Batteries" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
+            <a href="https://ndetobatteries.com/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Ndeto Batteries">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+            </a>
+            </div>
+            <div class="work-face work-back" aria-hidden="true" inert>
+                <span class="work-tag">Web Development</span>
+                <ol class="card-back-list">
+                  <li>Website for a Nairobi battery specialist with thirty-five years at the bench</li>
+                  <li>Batteries, repairs, swaps, and testing laid out for cars, trucks, boda bodas, and fleets</li>
+                  <li>One-tap call and WhatsApp so visitors turn straight into customers</li>
+                </ol>
+              <button type="button" class="work-back-btn" aria-label="Hide details for Ndeto Batteries"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+              <a href="https://ndetobatteries.com/" target="_blank" rel="noopener noreferrer" class="back-visit-btn" aria-label="Visit Ndeto Batteries"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg></a>
+            </div>
           </div>
         </div>
 
-        <div class="work-card">
-          <p class="work-title brand-jaghet">jaghet</p>
-          <button type="button" class="work-info-btn" aria-label="Show details for Jaghet" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
-          <a href="https://jaghet.com/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Jaghet">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-          </a>
-          <div class="work-info" hidden>
-            <span class="work-tag">E-commerce</span>
-            <ol class="card-back-list">
-              <li>Online store for embroidered and statement jackets sourced from around the world</li>
-              <li>Bold, poster-style branding built around wearing your personality</li>
-              <li>Shop, account, and cart flows ready for the first drop</li>
-            </ol>
+        <div class="work-card" style="--b:#e2a33a;--bi:#3d0d0d;--ba:#7f1d1e">
+          <div class="work-card-inner">
+            <div class="work-face work-front">
+            <p class="work-title brand-jaghet">jaghet</p>
+            <button type="button" class="work-info-btn" aria-label="Show details for Jaghet" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
+            <a href="https://jaghet.com/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Jaghet">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+            </a>
+            </div>
+            <div class="work-face work-back" aria-hidden="true" inert>
+                <span class="work-tag">E-commerce</span>
+                <ol class="card-back-list">
+                  <li>Online store for embroidered and statement jackets sourced from around the world</li>
+                  <li>Bold, poster-style branding built around wearing your personality</li>
+                  <li>Shop, account, and cart flows ready for the first drop</li>
+                </ol>
+              <button type="button" class="work-back-btn" aria-label="Hide details for Jaghet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+              <a href="https://jaghet.com/" target="_blank" rel="noopener noreferrer" class="back-visit-btn" aria-label="Visit Jaghet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg></a>
+            </div>
           </div>
         </div>
 
-        <div class="work-card">
-          <p class="work-title brand-geoepic">Geoepic <span class="accent">Surveys</span></p>
-          <button type="button" class="work-info-btn" aria-label="Show details for Geoepic Surveys" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
-          <a href="https://geoepic.co.ke/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Geoepic Surveys">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-          </a>
-          <div class="work-info" hidden>
-            <span class="work-tag">Web Development</span>
-            <ol class="card-back-list">
-              <li>Professional web presence for a geospatial and land-surveying consultancy</li>
-              <li>Clear presentation of surveying, GIS, and engineering-survey services</li>
-              <li>Sites built to convert visitors into service enquiries</li>
-            </ol>
+        <div class="work-card" style="--b:#3f6a94;--bi:#ffffff;--ba:#d6e6f5">
+          <div class="work-card-inner">
+            <div class="work-face work-front">
+            <p class="work-title brand-geoepic">Geoepic <span class="accent">Surveys</span></p>
+            <button type="button" class="work-info-btn" aria-label="Show details for Geoepic Surveys" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
+            <a href="https://geoepic.co.ke/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Geoepic Surveys">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+            </a>
+            </div>
+            <div class="work-face work-back" aria-hidden="true" inert>
+                <span class="work-tag">Web Development</span>
+                <ol class="card-back-list">
+                  <li>Professional web presence for a geospatial and land-surveying consultancy</li>
+                  <li>Clear presentation of surveying, GIS, and engineering-survey services</li>
+                  <li>Sites built to convert visitors into service enquiries</li>
+                </ol>
+              <button type="button" class="work-back-btn" aria-label="Hide details for Geoepic Surveys"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+              <a href="https://geoepic.co.ke/" target="_blank" rel="noopener noreferrer" class="back-visit-btn" aria-label="Visit Geoepic Surveys"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg></a>
+            </div>
           </div>
         </div>
 
-        <div class="work-card">
-          <p class="work-title brand-latent">Latent <span class="accent">Earth</span></p>
-          <button type="button" class="work-info-btn" aria-label="Show details for Latent Earth" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
-          <a href="https://le.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Latent Earth">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-          </a>
-          <div class="work-info" hidden>
-            <span class="work-tag">Ongoing Project</span>
-            <ol class="card-back-list">
-              <li>A browser laboratory for discovering signals hidden inside Earth-observation embeddings</li>
-              <li>Side-by-side comparison of imagery, embeddings, clusters, and ranked signals in one view</li>
-              <li>Built for interrogating satellite data without writing code, still under active development</li>
-            </ol>
+        <div class="work-card" style="--b:#1f7f8c;--bi:#ffffff;--ba:#c9f2f7">
+          <div class="work-card-inner">
+            <div class="work-face work-front">
+            <p class="work-title brand-latent">Latent <span class="accent">Earth</span></p>
+            <button type="button" class="work-info-btn" aria-label="Show details for Latent Earth" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
+            <a href="https://le.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Latent Earth">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+            </a>
+            </div>
+            <div class="work-face work-back" aria-hidden="true" inert>
+                <span class="work-tag">Ongoing Project</span>
+                <ol class="card-back-list">
+                  <li>A browser laboratory for discovering signals hidden inside Earth-observation embeddings</li>
+                  <li>Side-by-side comparison of imagery, embeddings, clusters, and ranked signals in one view</li>
+                  <li>Built for interrogating satellite data without writing code, still under active development</li>
+                </ol>
+              <button type="button" class="work-back-btn" aria-label="Hide details for Latent Earth"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+              <a href="https://le.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="back-visit-btn" aria-label="Visit Latent Earth"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg></a>
+            </div>
           </div>
         </div>
 
-        <div class="work-card">
-          <p class="work-title"><span style="color:#c2483d">Climate</span> Risk Assessment</p>
-          <button type="button" class="work-info-btn" aria-label="Show details for Climate Risk Assessment" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
-          <div class="work-info" hidden>
-            <span class="work-tag">Climate Risk Analysis</span>
-            <ol class="card-back-list">
-              <li>Climate-risk and spatial analysis covering drought, flood, heat, and water-security hazards</li>
-              <li>Python workflows for collecting, processing, and validating environmental datasets</li>
-              <li>Structured climate-risk reporting with automated, standards-aligned outputs</li>
-              <li>Clear technical documentation that communicates risk insights to any audience</li>
-            </ol>
+        <div class="work-card" style="--b:#b23f35;--bi:#ffffff;--ba:#ffd9d4">
+          <div class="work-card-inner">
+            <div class="work-face work-front">
+            <p class="work-title"><span style="color:#c2483d">Climate</span> Risk Assessment</p>
+            <button type="button" class="work-info-btn" aria-label="Show details for Climate Risk Assessment" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
+            </div>
+            <div class="work-face work-back" aria-hidden="true" inert>
+                <span class="work-tag">Climate Risk Analysis</span>
+                <ol class="card-back-list">
+                  <li>Climate-risk and spatial analysis covering drought, flood, heat, and water-security hazards</li>
+                  <li>Python workflows for collecting, processing, and validating environmental datasets</li>
+                  <li>Structured climate-risk reporting with automated, standards-aligned outputs</li>
+                  <li>Clear technical documentation that communicates risk insights to any audience</li>
+                </ol>
+              <button type="button" class="work-back-btn" aria-label="Hide details for Climate Risk Assessment"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+            </div>
           </div>
         </div>
 
-        <div class="work-card">
-          <p class="work-title brand-pangakazi">panga <span class="accent">kazi</span></p>
-          <button type="button" class="work-info-btn" aria-label="Show details for Pangakazi" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
-          <a href="https://pangakazi.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Pangakazi">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-          </a>
-          <div class="work-info" hidden>
-            <span class="work-tag">Productivity Tool</span>
-            <ol class="card-back-list">
-              <li>Turning informal WhatsApp and SMS messages into clean, timestamped job records</li>
-              <li>Automatic extraction of client, task, and schedule details from chat threads</li>
-              <li>Lightweight tools built for freelancers and small crews working over chat apps</li>
-            </ol>
+        <div class="work-card" style="--b:#a49660;--bi:#1a1608;--ba:#3b3315">
+          <div class="work-card-inner">
+            <div class="work-face work-front">
+            <p class="work-title brand-pangakazi">panga <span class="accent">kazi</span></p>
+            <button type="button" class="work-info-btn" aria-label="Show details for Pangakazi" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
+            <a href="https://pangakazi.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Pangakazi">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+            </a>
+            </div>
+            <div class="work-face work-back" aria-hidden="true" inert>
+                <span class="work-tag">Productivity Tool</span>
+                <ol class="card-back-list">
+                  <li>Turning informal WhatsApp and SMS messages into clean, timestamped job records</li>
+                  <li>Automatic extraction of client, task, and schedule details from chat threads</li>
+                  <li>Lightweight tools built for freelancers and small crews working over chat apps</li>
+                </ol>
+              <button type="button" class="work-back-btn" aria-label="Hide details for Pangakazi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+              <a href="https://pangakazi.simonmapper.co.ke/" target="_blank" rel="noopener noreferrer" class="back-visit-btn" aria-label="Visit Pangakazi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg></a>
+            </div>
           </div>
         </div>
 
-        <div class="work-card">
-          <p class="work-title"><span style="color:#b8860b">Property</span> Sales</p>
-          <button type="button" class="work-info-btn" aria-label="Show details for Property Sales" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
-          <a href="/demos/properties/" class="card-visit-btn" aria-label="View live demo">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-          </a>
-          <div class="work-info" hidden>
-            <span class="work-tag">Geospatial Web Application</span>
-            <ol class="card-back-list">
-              <li>Interactive parcel mapping with live availability status</li>
-              <li>Search by location, size, and price across listed properties</li>
-              <li>Visual, map-first property discovery instead of spreadsheets</li>
-            </ol>
+        <div class="work-card" style="--b:#b8860b;--bi:#1a1300;--ba:#3d2c00">
+          <div class="work-card-inner">
+            <div class="work-face work-front">
+            <p class="work-title"><span style="color:#b8860b">Property</span> Sales</p>
+            <button type="button" class="work-info-btn" aria-label="Show details for Property Sales" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
+            <a href="/demos/properties/" class="card-visit-btn" aria-label="View live demo">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+            </a>
+            </div>
+            <div class="work-face work-back" aria-hidden="true" inert>
+                <span class="work-tag">Geospatial Web Application</span>
+                <ol class="card-back-list">
+                  <li>Interactive parcel mapping with live availability status</li>
+                  <li>Search by location, size, and price across listed properties</li>
+                  <li>Visual, map-first property discovery instead of spreadsheets</li>
+                </ol>
+              <button type="button" class="work-back-btn" aria-label="Hide details for Property Sales"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+              <a href="/demos/properties/" class="back-visit-btn" aria-label="View live demo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg></a>
+            </div>
           </div>
         </div>
 
-        <div class="work-card">
-          <p class="work-title">Susceptibility Mapping</p>
-          <button type="button" class="work-info-btn" aria-label="Show details for Susceptibility Mapping" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
-          <a href="https://github.com/Issimonmutunga/floodske" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="View on GitHub">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-          </a>
-          <div class="work-info" hidden>
-            <span class="work-tag">Flood Risk Analysis</span>
-            <ol class="card-back-list">
-              <li>Flood-risk mapping using terrain, rainfall, and land-use data</li>
-              <li>A single susceptibility index built from multiple risk factors</li>
-              <li>Outputs designed to support disaster preparedness and planning</li>
-            </ol>
+        <div class="work-card" style="--b:#1d4ed8;--bi:#ffffff;--ba:#cfe0ff">
+          <div class="work-card-inner">
+            <div class="work-face work-front">
+            <p class="work-title">Susceptibility Mapping</p>
+            <button type="button" class="work-info-btn" aria-label="Show details for Susceptibility Mapping" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
+            <a href="https://github.com/Issimonmutunga/floodske" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="View on GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+            </a>
+            </div>
+            <div class="work-face work-back" aria-hidden="true" inert>
+                <span class="work-tag">Flood Risk Analysis</span>
+                <ol class="card-back-list">
+                  <li>Flood-risk mapping using terrain, rainfall, and land-use data</li>
+                  <li>A single susceptibility index built from multiple risk factors</li>
+                  <li>Outputs designed to support disaster preparedness and planning</li>
+                </ol>
+              <button type="button" class="work-back-btn" aria-label="Hide details for Susceptibility Mapping"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+              <a href="https://github.com/Issimonmutunga/floodske" target="_blank" rel="noopener noreferrer" class="back-visit-btn" aria-label="View on GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg></a>
+            </div>
           </div>
         </div>
 
-        <div class="work-card">
-          <p class="work-title">Crop Suitability Analysis</p>
-          <button type="button" class="work-info-btn" aria-label="Show details for Crop Suitability Analysis" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
-          <a href="https://github.com/Issimonmutunga/AHP-Project" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="View on GitHub">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-          </a>
-          <div class="work-info" hidden>
-            <span class="work-tag">Agricultural GIS Analysis</span>
-            <ol class="card-back-list">
-              <li>Multi-criteria (AHP) suitability mapping using soil, rainfall, temperature, and elevation</li>
-              <li>A single suitability score per zone instead of judging factors separately</li>
-              <li>Insights that de-risk cultivation decisions before investment</li>
-            </ol>
+        <div class="work-card" style="--b:#3f6212;--bi:#ffffff;--ba:#dcf5b8">
+          <div class="work-card-inner">
+            <div class="work-face work-front">
+            <p class="work-title">Crop Suitability Analysis</p>
+            <button type="button" class="work-info-btn" aria-label="Show details for Crop Suitability Analysis" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
+            <a href="https://github.com/Issimonmutunga/AHP-Project" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="View on GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+            </a>
+            </div>
+            <div class="work-face work-back" aria-hidden="true" inert>
+                <span class="work-tag">Agricultural GIS Analysis</span>
+                <ol class="card-back-list">
+                  <li>Multi-criteria (AHP) suitability mapping using soil, rainfall, temperature, and elevation</li>
+                  <li>A single suitability score per zone instead of judging factors separately</li>
+                  <li>Insights that de-risk cultivation decisions before investment</li>
+                </ol>
+              <button type="button" class="work-back-btn" aria-label="Hide details for Crop Suitability Analysis"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+              <a href="https://github.com/Issimonmutunga/AHP-Project" target="_blank" rel="noopener noreferrer" class="back-visit-btn" aria-label="View on GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg></a>
+            </div>
           </div>
         </div>
 
-        <div class="work-card">
-          <p class="work-title brand-sauti">Sauti Kwa Ukuta</p>
-          <button type="button" class="work-info-btn" aria-label="Show details for Sauti Kwa Ukuta" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
-          <a href="https://fuzzy-waddle-nu.vercel.app/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Sauti Kwa Ukuta">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-          </a>
-          <div class="work-info" hidden>
-            <span class="work-tag">Web Development</span>
-            <ol class="card-back-list">
-              <li>A resource hub for lived narratives, harm-reduction, and human-rights information</li>
-              <li>A safe, accessible space centered on the voices of the community it serves</li>
-              <li>Design built for young women, gender-diverse people, and students in Kenya</li>
-            </ol>
+        <div class="work-card" style="--b:#6b2147;--bi:#fff5f9;--ba:#f7c6dc">
+          <div class="work-card-inner">
+            <div class="work-face work-front">
+            <p class="work-title brand-sauti">Sauti Kwa Ukuta</p>
+            <button type="button" class="work-info-btn" aria-label="Show details for Sauti Kwa Ukuta" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
+            <a href="https://fuzzy-waddle-nu.vercel.app/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Sauti Kwa Ukuta">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+            </a>
+            </div>
+            <div class="work-face work-back" aria-hidden="true" inert>
+                <span class="work-tag">Web Development</span>
+                <ol class="card-back-list">
+                  <li>A resource hub for lived narratives, harm-reduction, and human-rights information</li>
+                  <li>A safe, accessible space centered on the voices of the community it serves</li>
+                  <li>Design built for young women, gender-diverse people, and students in Kenya</li>
+                </ol>
+              <button type="button" class="work-back-btn" aria-label="Hide details for Sauti Kwa Ukuta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+              <a href="https://fuzzy-waddle-nu.vercel.app/" target="_blank" rel="noopener noreferrer" class="back-visit-btn" aria-label="Visit Sauti Kwa Ukuta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg></a>
+            </div>
           </div>
         </div>
 
-        <div class="work-card">
-          <p class="work-title brand-tesseract">Tesseract <span class="accent">Explorer</span></p>
-          <button type="button" class="work-info-btn" aria-label="Show details for Tesseract Explorer" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
-          <a href="https://tesseract-explorer.vercel.app/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Tesseract Explorer">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
-          </a>
-          <div class="work-info" hidden>
-            <span class="work-tag">Hobby Project</span>
-            <ol class="card-back-list">
-              <li>A mathematically true 4D hypercube: 16 vertices and 32 edges, rotating in the XW, YW, and ZW planes</li>
-              <li>Perspective projection from four dimensions down into a real-time Three.js scene</li>
-              <li>A self-directed experiment in geometry, WebGL, and spatial reasoning built for the fun of it</li>
-            </ol>
+        <div class="work-card" style="--b:#262626;--bi:#f2f2f2;--ba:#a3a3a3">
+          <div class="work-card-inner">
+            <div class="work-face work-front">
+            <p class="work-title brand-tesseract">Tesseract <span class="accent">Explorer</span></p>
+            <button type="button" class="work-info-btn" aria-label="Show details for Tesseract Explorer" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11.2v5"/><path d="M12 7.9h.01"/></svg></button>
+            <a href="https://tesseract-explorer.vercel.app/" target="_blank" rel="noopener noreferrer" class="card-visit-btn" aria-label="Visit Tesseract Explorer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg>
+            </a>
+            </div>
+            <div class="work-face work-back" aria-hidden="true" inert>
+                <span class="work-tag">Hobby Project</span>
+                <ol class="card-back-list">
+                  <li>A mathematically true 4D hypercube: 16 vertices and 32 edges, rotating in the XW, YW, and ZW planes</li>
+                  <li>Perspective projection from four dimensions down into a real-time Three.js scene</li>
+                  <li>A self-directed experiment in geometry, WebGL, and spatial reasoning built for the fun of it</li>
+                </ol>
+              <button type="button" class="work-back-btn" aria-label="Hide details for Tesseract Explorer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+              <a href="https://tesseract-explorer.vercel.app/" target="_blank" rel="noopener noreferrer" class="back-visit-btn" aria-label="Visit Tesseract Explorer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M15 6l6 6-6 6"/></svg></a>
+            </div>
           </div>
         </div>
 
     </div>
 
-    <div class="work-detail" id="work-detail" role="region" aria-label="Project details" hidden></div>
   </section>
 </Site>
 
@@ -302,22 +402,65 @@ import Site from '../layouts/Site.astro';
     gap: var(--gap);
   }
 
+  /* Each tile is a flip card: name on the front, details in brand colours on the back */
   .work-card {
+    position: relative;
+    min-height: var(--tile-h);
+    perspective: 1200px;
+    color: var(--ink);
+  }
+
+  .work-card-inner {
+    display: grid;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 0.6s var(--ease);
+  }
+
+  .work-card.is-flipped .work-card-inner {
+    transform: rotateY(180deg);
+  }
+
+  .work-face {
+    grid-area: 1 / 1;
     position: relative;
     min-height: var(--tile-h);
     padding: 0.85rem 0.85rem 2.9rem;
     border-radius: 12px;
-    background: var(--soft);
-    color: var(--ink);
     display: flex;
     flex-direction: column;
     gap: 0.45rem;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+  }
+
+  .work-front {
+    background: var(--soft);
     transition: background-color 0.25s var(--ease);
   }
 
-  .work-card:hover,
-  .work-card.is-active {
+  .work-card:hover .work-front {
     background: var(--soft-2);
+  }
+
+  .work-back {
+    transform: rotateY(180deg);
+    background: var(--b, var(--ink));
+    color: var(--bi, var(--bg));
+    padding: 0.9rem 0.95rem 2.9rem;
+  }
+
+  .work-back .work-tag {
+    font-family: var(--font-display);
+    font-size: 0.62rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.09em;
+    color: var(--ba, currentColor);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .work-card-inner { transition: none; }
   }
 
   .work-title {
@@ -464,8 +607,9 @@ import Site from '../layouts/Site.astro';
     filter: brightness(1.35);
   }
 
-  /* Info button bottom-left, link arrow bottom-right */
-  .work-info-btn {
+  /* Front: info button bottom-left, link arrow bottom-right */
+  .work-info-btn,
+  .work-back-btn {
     position: absolute;
     left: 0.8rem;
     bottom: 0.8rem;
@@ -475,8 +619,6 @@ import Site from '../layouts/Site.astro';
     padding: 0;
     border: none;
     border-radius: 999px;
-    background: color-mix(in srgb, var(--ink) 8%, transparent);
-    color: var(--ink);
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -484,7 +626,13 @@ import Site from '../layouts/Site.astro';
     transition: background-color 0.2s var(--ease), color 0.2s var(--ease);
   }
 
-  .work-info-btn svg {
+  .work-info-btn {
+    background: color-mix(in srgb, var(--ink) 8%, transparent);
+    color: var(--ink);
+  }
+
+  .work-info-btn svg,
+  .work-back-btn svg {
     width: 14px;
     height: 14px;
   }
@@ -493,6 +641,17 @@ import Site from '../layouts/Site.astro';
   .work-info-btn[aria-expanded="true"] {
     background: var(--ink);
     color: var(--bg);
+  }
+
+  /* Back: close button bottom-left, link arrow bottom-right, in the brand's colours */
+  .work-back-btn {
+    background: color-mix(in srgb, var(--bi, var(--bg)) 18%, transparent);
+    color: var(--bi, var(--bg));
+  }
+
+  .work-back-btn:hover {
+    background: var(--bi, var(--bg));
+    color: var(--b, var(--ink));
   }
 
   .card-visit-btn {
@@ -506,7 +665,18 @@ import Site from '../layouts/Site.astro';
     color: var(--ink);
   }
 
-  .card-visit-btn svg {
+  .back-visit-btn {
+    position: absolute;
+    right: 0.55rem;
+    bottom: 0.55rem;
+    z-index: 3;
+    padding: 0.35rem 0.45rem;
+    color: var(--bi, var(--bg));
+    display: inline-flex;
+  }
+
+  .card-visit-btn svg,
+  .back-visit-btn svg {
     width: 18px;
     height: 18px;
     stroke-width: 1.5;
@@ -514,73 +684,37 @@ import Site from '../layouts/Site.astro';
     transition: transform 0.3s var(--ease), opacity 0.25s var(--ease);
   }
 
+  .back-visit-btn svg { opacity: 0.8; }
+
   .work-card:hover .card-visit-btn svg,
-  .card-visit-btn:hover svg {
+  .card-visit-btn:hover svg,
+  .back-visit-btn:hover svg {
     transform: translateX(3px);
     opacity: 1;
   }
 
-  /* Details panel under the scrolling row */
-  .work-detail {
-    position: relative;
-    margin-top: 0.6rem;
-    padding: 1.6rem 3.6rem 1.6rem 1.7rem;
-    border-radius: 16px;
-    background: var(--soft-2);
-    animation: panel-in 0.35s var(--ease);
-  }
-
-  .work-detail[hidden] {
-    display: none;
-  }
-
-  @keyframes panel-in {
-    from { opacity: 0; transform: translateY(-6px); }
-    to { opacity: 1; transform: none; }
-  }
-
-  .work-detail-close {
-    position: absolute;
-    top: 0.9rem;
-    right: 0.9rem;
-    width: 28px;
-    height: 28px;
-    padding: 0;
-    border: none;
-    border-radius: 999px;
-    background: color-mix(in srgb, var(--ink) 8%, transparent);
-    color: var(--ink);
-    font-size: 1rem;
-    line-height: 1;
-    cursor: pointer;
-    transition: background-color 0.2s var(--ease), color 0.2s var(--ease);
-  }
-
-  .work-detail-close:hover {
-    background: var(--ink);
-    color: var(--bg);
-  }
 
   .card-back-list {
     counter-reset: card-list;
     display: flex;
     flex-direction: column;
-    gap: 0.55rem;
+    gap: 0.4rem;
   }
 
   .card-back-list li {
     counter-increment: card-list;
     display: flex;
     align-items: baseline;
-    gap: 0.8rem;
-    font-size: 0.875rem;
-    line-height: 1.65;
+    gap: 0.5rem;
+    font-size: 0.74rem;
+    line-height: 1.45;
   }
 
   .card-back-list li::before {
     content: counter(card-list, decimal-leading-zero);
     font-family: var(--font-display);
-    color: var(--muted);
+    font-size: 0.66rem;
+    color: var(--ba, currentColor);
     flex-shrink: 0;
   }
 
@@ -589,84 +723,46 @@ import Site from '../layouts/Site.astro';
 
   .work-page .work-grid {
     --tile-h: 132px;
-    grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
   }
 
-  @media (max-width: 560px) {
-    .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .work-detail { padding: 1.3rem 3rem 1.3rem 1.2rem; }
+  @media (max-width: 480px) {
+    .work-page .work-grid { grid-template-columns: 1fr; }
   }
 </style>
 
 <script>
-  /* Work tiles: the info button opens one shared details panel under the row */
+  /* Work tiles: the info button flips a card to its details; the close button flips it back */
   (function () {
     const grid = document.getElementById('work-grid');
-    const panel = document.getElementById('work-detail');
-    if (!grid || !panel) return;
+    if (!grid) return;
 
-    let active = null;
-
-    function closePanel() {
-      if (active) {
-        active.classList.remove('is-active');
-        const btn = active.querySelector('.work-info-btn');
-        if (btn) btn.setAttribute('aria-expanded', 'false');
-      }
-      active = null;
-      panel.hidden = true;
-      panel.textContent = '';
+    function setFlipped(card, flipped) {
+      const front = card.querySelector('.work-front');
+      const back = card.querySelector('.work-back');
+      card.classList.toggle('is-flipped', flipped);
+      card.querySelector('.work-info-btn').setAttribute('aria-expanded', String(flipped));
+      front.inert = flipped;
+      front.setAttribute('aria-hidden', String(flipped));
+      back.inert = !flipped;
+      back.setAttribute('aria-hidden', String(!flipped));
+      const target = flipped ? back.querySelector('.work-back-btn') : front.querySelector('.work-info-btn');
+      if (target) target.focus({ preventScroll: true });
     }
 
-    function openPanel(card) {
-      closePanel();
-
-      const info = card.querySelector('.work-info');
-      if (!info) return;
-
-      const list = info.querySelector('.card-back-list');
-      if (list) panel.appendChild(list.cloneNode(true));
-
-      const close = document.createElement('button');
-      close.type = 'button';
-      close.className = 'work-detail-close';
-      close.setAttribute('aria-label', 'Close details');
-      close.textContent = '×';
-      close.addEventListener('click', function () {
-        const btn = active && active.querySelector('.work-info-btn');
-        closePanel();
-        if (btn) btn.focus();
-      });
-      panel.appendChild(close);
-
-      active = card;
-      card.classList.add('is-active');
-      const infoBtn = card.querySelector('.work-info-btn');
-      if (infoBtn) infoBtn.setAttribute('aria-expanded', 'true');
-      panel.hidden = false;
-      panel.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-    }
-
-    grid.querySelectorAll('.work-card').forEach(function (card) {
-      const btn = card.querySelector('.work-info-btn');
-      if (!btn) return;
-      btn.addEventListener('click', function (e) {
-        e.preventDefault();
-        e.stopPropagation();
-        if (active === card) {
-          closePanel();
-        } else {
-          openPanel(card);
-        }
-      });
+    grid.addEventListener('click', function (e) {
+      const info = e.target.closest('.work-info-btn');
+      const close = e.target.closest('.work-back-btn');
+      if (!info && !close) return;
+      e.preventDefault();
+      setFlipped((info || close).closest('.work-card'), Boolean(info));
     });
 
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && active) {
-        const btn = active.querySelector('.work-info-btn');
-        closePanel();
-        if (btn) btn.focus();
-      }
+      if (e.key !== 'Escape') return;
+      grid.querySelectorAll('.work-card.is-flipped').forEach(function (card) {
+        setFlipped(card, false);
+      });
     });
   })();
 </script>
