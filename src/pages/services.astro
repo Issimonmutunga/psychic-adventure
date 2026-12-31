@@ -1,33 +1,6 @@
 ---
 import Site from '../layouts/Site.astro';
-
-// Each service gets a small line icon; the "a" (accent) parts take the card's own colour
-const services = [
-  { name: 'GIS & Spatial Analysis', hue: '#0d9488',
-    keywords: 'Location analysis, spatial modelling, site assessment, and geographic decision support.',
-    icon: [['a', 'M12 3l9 4.5-9 4.5-9-4.5z'], ['', 'M3 12l9 4.5 9-4.5'], ['', 'M3 16.5l9 4.5 9-4.5']] },
-  { name: 'Geospatial Data Engineering', hue: '#4f46e5',
-    keywords: 'Spatial databases, data pipelines, processing systems, and large-scale geospatial workflows.',
-    icon: [['', 'M5 5.5c0-1.4 3.1-2.5 7-2.5s7 1.1 7 2.5-3.1 2.5-7 2.5-7-1.1-7-2.5z'], ['', 'M5 5.5v6c0 1.4 3.1 2.5 7 2.5s7-1.1 7-2.5v-6'], ['', 'M5 11.5v6c0 1.4 3.1 2.5 7 2.5'], ['a', 'M14 19h3.5'], ['a', 'M19.5 17a2 2 0 1 1 0 4 2 2 0 0 1 0-4z']] },
-  { name: 'Remote Sensing & Earth Observation', hue: '#0284c7',
-    keywords: 'Satellite imagery, land-cover mapping, environmental monitoring, and change detection.',
-    icon: [['', 'M10.5 8.5h3a.5.5 0 0 1 .5.5v5a.5.5 0 0 1-.5.5h-3a.5.5 0 0 1-.5-.5V9a.5.5 0 0 1 .5-.5z'], ['', 'M3 9.5h6v4H3zM15 9.5h6v4h-6z'], ['', 'M6 9.5v4M18 9.5v4'], ['a', 'M9.6 17.5a3.4 3.4 0 0 0 4.8 0'], ['a', 'M7.5 19.6a6.4 6.4 0 0 0 9 0']] },
-  { name: 'Climate & Environmental Risk', hue: '#d97706',
-    keywords: 'Climate modelling, hazard assessment, environmental risk, and resilience analysis.',
-    icon: [['a', 'M12 6.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7z'], ['a', 'M12 2.5v1.2M5.6 4.6l.9.9M18.4 4.6l-.9.9'], ['', 'M3 16.5c1.5-1.2 3-1.2 4.5 0s3 1.2 4.5 0 3-1.2 4.5 0 3 1.2 4.5 0'], ['', 'M3 20.5c1.5-1.2 3-1.2 4.5 0s3 1.2 4.5 0 3-1.2 4.5 0 3 1.2 4.5 0']] },
-  { name: 'AI & Data Automation', hue: '#7c3aed',
-    keywords: 'Intelligent workflows, Python automation, AI-assisted processing, and custom data tools.',
-    icon: [['a', 'M11 3c.6 3.6 2.4 5.4 6 6-3.6.6-5.4 2.4-6 6-.6-3.6-2.4-5.4-6-6 3.6-.6 5.4-2.4 6-6z'], ['', 'M18.5 14.5c.3 1.5.9 2.1 2.4 2.4-1.5.3-2.1.9-2.4 2.4-.3-1.5-.9-2.1-2.4-2.4 1.5-.3 2.1-.9 2.4-2.4z'], ['', 'M5.5 16.5c.2 1 .6 1.4 1.6 1.6-1 .2-1.4.6-1.6 1.6-.2-1-.6-1.4-1.6-1.6 1-.2 1.4-.6 1.6-1.6z']] },
-  { name: 'Maps & Data Visualization', hue: '#e11d48',
-    keywords: 'Professional cartography, interactive maps, dashboards, and visual communication.',
-    icon: [['', 'M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z'], ['', 'M9 4v14M15 6v14'], ['a dash', 'M5 15.5c2-3.5 3.5-1 5.5-3.5s3.5-1.5 5-4 2-2 3-2.5']] },
-  { name: 'Web Design & Development', hue: '#059669',
-    keywords: 'Custom websites and web apps, from consultancy sites to data-driven tools and dashboards.',
-    icon: [['', 'M5 4h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z'], ['', 'M3 8.5h18'], ['', 'M6 6.3h.01M8.3 6.3h.01'], ['a', 'M10 12.5l-2 2 2 2M14 12.5l2 2-2 2']] },
-  { name: 'Professional Demo Videos', hue: '#ea580c',
-    keywords: 'Polished product walkthroughs and explainer videos that show your software, maps, or data tools in action. video screen recording walkthrough explainer product launch tutorial motion',
-    icon: [['', 'M6 5h8a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3z'], ['', 'M17 10l4-2.5v9L17 14'], ['a fill', 'M8.5 9.3v5.4l4.3-2.7z']] },
-];
+import { services } from '../data/services';
 ---
 <Site
   title="Services"
