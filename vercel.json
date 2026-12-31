@@ -1,11 +1,49 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "rewrites": [
-    { "source": "/demos/properties/seller", "destination": "/demos/properties/index.html" },
-    { "source": "/demos/properties/seller/", "destination": "/demos/properties/index.html" },
-    { "source": "/demos/properties/admin", "destination": "/demos/properties/index.html" },
-    { "source": "/demos/properties/admin/", "destination": "/demos/properties/index.html" },
-    { "source": "/demos/properties/plot", "destination": "/demos/properties/index.html" },
-    { "source": "/demos/properties/plot/:path*", "destination": "/demos/properties/index.html" }
+    {
+      "source": "/demos/properties/seller",
+      "destination": "/demos/properties/index.html"
+    },
+    {
+      "source": "/demos/properties/seller/",
+      "destination": "/demos/properties/index.html"
+    },
+    {
+      "source": "/demos/properties/admin",
+      "destination": "/demos/properties/index.html"
+    },
+    {
+      "source": "/demos/properties/admin/",
+      "destination": "/demos/properties/index.html"
+    },
+    {
+      "source": "/demos/properties/plot",
+      "destination": "/demos/properties/index.html"
+    },
+    {
+      "source": "/demos/properties/plot/:path*",
+      "destination": "/demos/properties/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/demos/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, follow"
+        }
+      ]
+    },
+    {
+      "source": "/googlef876d1f1ac061587.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
   ]
 }
